@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supershyft Corporate Deck</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  corporate pitch for HR leaders: calm, clinical, confident
+   IDEA   a routine lab report becoming living health intelligence; the BIO-AI orb is the hub that connects every part
+   PICTURE the BIO-AI orb on slide 02, radiating rays and flowing particles out to each module
+   COLOUR deep forest green canvas, off-white info slides, teal for data and connectors, magenta only for emphasis and review flags
+   TYPE   Inter Tight for headlines, Inter for body (Apple-like)
+   LAYOUT fixed 16:9 stage scaled to fit on desktop; below 860px slides reflow into a vertical reader */
+:root{color-scheme:dark;--forest:#0b2a24;--forest2:#11392f;--deep:#082019;--teal:#2fb4a2;--mint:#a8e6da;--paper:#f5f7f3;--ink:#0f1f1b;--mutd:#a7c4bc;--mutl:#4a5f59;--lined:rgba(168,230,218,.2);--linel:#d6e0db;--mag:#e03c7c;--magl:#ff8db5;--logo:url(data:image/png;base64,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)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--deep);color:#eef5f2;font:16px/1.5 Inter,system-ui,sans-serif;overflow:hidden}
+#app{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto}
+#vp{position:relative;overflow:hidden}
+.stage{position:absolute;left:0;top:0;width:1600px;height:900px;transform-origin:0 0}
+.slide{position:absolute;inset:0;width:1600px;height:900px;padding:132px 140px 88px;font-size:20px;background:var(--forest);color:#eef5f2;opacity:0;visibility:hidden;transition:opacity .55s ease,visibility .55s;overflow:hidden}
+.slide.active{opacity:1;visibility:visible}
+.slide.light{background:var(--paper);color:var(--ink)}
+.lg-m{position:absolute;top:34px;left:140px;width:72px;height:72px;background:#fff;-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
+.light .lg-m{background:var(--forest)}
+h1,h2,h3,.disp{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;letter-spacing:-.03em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:3.4em}
+h2{font-size:2.8em}
+h3{font-size:1.4em;letter-spacing:-.01em}
+p{margin:0}
+.lead{font-size:1.3em;line-height:1.45;margin-top:.9em;max-width:32em}
+.mut{color:var(--mutd)}
+.light .mut{color:var(--mutl)}
+.small{font-size:.8em}
+svg.i{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.rev{position:absolute;top:48px;right:140px;font:500 .72em Inter,sans-serif;border:1.5px dashed var(--magl);color:var(--magl);background:transparent;border-radius:99px;padding:6px 14px;cursor:pointer}
+.light .rev{border-color:var(--mag);color:var(--mag)}
+.fl{display:inline-block;vertical-align:middle;font:500 .62em/1 Inter,sans-serif;letter-spacing:0;border:1.5px dashed var(--magl);color:var(--magl);border-radius:99px;padding:4px 9px;margin-left:.5em;white-space:nowrap}
+.light .fl{border-color:var(--mag);color:var(--mag)}
+.noflags .rev,.noflags .fl{display:none}
+.ph{border:1.5px dashed rgba(168,230,218,.45);border-radius:16px;background:repeating-linear-gradient(135deg,rgba(168,230,218,.05) 0 10px,transparent 10px 20px);color:var(--mutd);padding:20px;display:grid;place-content:center;text-align:center;gap:6px}
+.light .ph{border-color:#a9bdb6;color:var(--mutl);background:repeating-linear-gradient(135deg,rgba(15,31,27,.04) 0 10px,transparent 10px 20px)}
+.ph strong{color:#eef5f2;font-weight:600}
+.light .ph strong{color:var(--ink)}
+.ic{display:grid;place-items:center;border-radius:50%;border:1.5px solid rgba(168,230,218,.55);background:var(--forest2);color:var(--mint);position:relative;z-index:1}
+.light .ic{background:#fff;border-color:#9fd6cb;color:#0d7a6c}
+/* step builds */
+[data-step]{opacity:0;transform:translateY(18px);transition:opacity .7s ease var(--d,0s),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+[data-step].on{opacity:1;transform:none}
+.sc[data-step]{transform:scale(.82);transform-box:fill-box;transform-origin:center}
+.sc[data-step].on{transform:none}
+.ln{position:absolute;height:2px;background:var(--teal);z-index:0}
+.ln[data-step]{opacity:1;transform:scaleX(0);transform-origin:left center}
+.ln[data-step].on{transform:scaleX(1)}
+path[data-step]{opacity:1;transform:none;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1s ease var(--d,0s)}
+path[data-step].on{stroke-dashoffset:0}
+circle[data-step]{transform:none}
+.rm [data-step],.rm .orb,.rm .fp,.rm .stk,.rm .orbit{transition:none!important;animation:none!important}
+ul.tick{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:9px;font-size:1.02em}
+ul.tick li{display:flex;gap:10px;align-items:flex-start}
+ul.tick li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--teal);margin-top:.55em}
+/* 01 hero: lab to BIO-AI engine to app */
+#hero{background:radial-gradient(ellipse 60% 70% at 72% 45%,#113f37 0,#0a2a24 45%,#061915 100%)}
+.hero{display:grid;grid-template-columns:560px minmax(0,1fr);gap:40px;align-items:center;height:590px;margin-top:6px}
+.hero h1{font-size:2.85em;font-weight:600;letter-spacing:-.035em;line-height:1.04;background:linear-gradient(180deg,#ffffff 30%,#bfe9df);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hsub{font-size:1.15em;line-height:1.5;margin-top:24px;color:#a9c9c1;max-width:24em}
+.hv{position:relative;width:740px;height:620px;justify-self:end;zoom:.9}
+.hvs{position:absolute;inset:0;width:740px;height:620px;overflow:visible}
+.hvs .cap{font:500 15px Inter,sans-serif;fill:#8fb3aa;letter-spacing:.01em}
+.hvs g.sc[data-step]{transform:translateY(16px)}
+.hvs g.sc[data-step].on{transform:none}
+.hvs text[data-step]{transform:none}
+.liq{animation:slosh 5s ease-in-out infinite}
+@keyframes slosh{50%{transform:translateY(-3px)}}
+.eng{position:absolute;left:332px;top:304px;width:150px;height:150px;margin:-75px 0 0 -75px}
+.eng-o{width:100%;height:100%;border-radius:50%;display:grid;place-content:center;text-align:center;background:radial-gradient(circle at 34% 28%,#c6b8ff 0,#7c63e6 28%,#3a6fd8 55%,#1a9c9a 82%,#0d5a55 100%);border:1px solid rgba(214,206,255,.45);box-shadow:0 0 0 12px rgba(124,99,230,.08),0 0 0 26px rgba(52,214,194,.05),0 0 80px rgba(110,110,255,.4);animation:breathe 4.2s ease-in-out infinite}
+.eng-o b{font:600 1.6em "Inter Tight",Inter,sans-serif;letter-spacing:-.03em}
+.eng-o span{font-size:.72em;color:#eef0ff;opacity:.85}
+.phone{position:absolute;left:472px;top:12px;width:266px;height:548px;border-radius:46px;padding:9px;background:linear-gradient(145deg,#6e7a78,#2b3331 30%,#11171a 60%,#4b5654);box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 40px 80px rgba(0,0,0,.55),0 10px 30px rgba(0,0,0,.35),0 0 60px rgba(52,214,194,.12)}
+.phone[data-step]{transform:translateY(24px) scale(.97)}
+.phone[data-step].on{transform:none}
+.ph-btn{position:absolute;width:3px;border-radius:2px;background:#3a4442}
+.ph-btn.a{left:-2px;top:110px;height:28px}
+.ph-btn.b{left:-2px;top:150px;height:46px}
+.ph-btn.c{right:-2px;top:140px;height:70px}
+.ph-scr{position:relative;width:100%;height:100%;border-radius:38px;overflow:hidden;background:#0b1d19}
+.ph-sb{height:34px;display:flex;align-items:center;justify-content:space-between;padding:0 22px 0 26px;font:600 12px Inter,sans-serif;color:#fff;position:relative}
+.isl{position:absolute;left:50%;top:9px;width:78px;height:22px;margin-left:-39px;border-radius:12px;background:#000}
+.sbi svg{width:34px;height:10px;fill:#fff;color:#fff;display:block}
+.ph-scr img{display:block;width:100%;height:auto}
+.gloss{position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.12) 0,rgba(255,255,255,0) 32%,rgba(255,255,255,0) 70%,rgba(255,255,255,.05) 100%);pointer-events:none}
+.hpz{position:absolute;left:0;top:0;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 8px 3px rgba(255,120,160,.45);offset-path:var(--p);offset-anchor:center;opacity:0}
+.hpz.t{box-shadow:0 0 8px 3px rgba(80,220,200,.5)}
+.s1 .hpz{animation:pz var(--t,2.6s) cubic-bezier(.45,.05,.55,.95) var(--d,0s) infinite}
+.rm .hpz{display:none}
+.proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;border-top:1px solid rgba(255,255,255,.09);padding-top:22px}
+.proof div{display:flex;align-items:center;gap:14px;font-size:1.02em;font-weight:500;color:#dfeee9}
+.proof .ic{width:44px;height:44px;background:rgba(255,255,255,.04);border-color:rgba(168,230,218,.3)}
+/* 02 ecosystem: living intelligence tree */
+#ecosystem{background:radial-gradient(ellipse 70% 60% at 50% 40%,#0f3d36 0,#082b25 58%,#061f1b 100%)}
+.eco{position:absolute;inset:0}
+.eco>svg{position:absolute;inset:0;width:1600px;height:900px;overflow:visible}
+.eco path[data-step]{transition:stroke-dashoffset 1.6s cubic-bezier(.45,.05,.25,1) var(--d,0s)}
+.amb{animation:tw 4s ease-in-out var(--d,0s) infinite}
+@keyframes tw{50%{opacity:.12}}
+.halo{transform-box:fill-box;transform-origin:center;animation:halo 5s ease-in-out infinite}
+.halo.b{animation-delay:-2.5s}
+@keyframes halo{50%{transform:scale(1.05);opacity:.45}}
+.wave{opacity:0;transform-box:fill-box;transform-origin:center}
+.s0 .wave.a{animation:wave 2.4s cubic-bezier(.2,.6,.3,1) .9s 1 both}
+.s1 .wave.b{animation:wave 2.4s cubic-bezier(.2,.6,.3,1) 0s 1 both}
+@keyframes wave{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3.4)}}
+.orb-w{position:absolute;left:800px;top:372px;width:228px;height:228px;margin:-114px 0 0 -114px}
+.orb{width:100%;height:100%;border-radius:50%;display:grid;place-content:center;text-align:center;background:radial-gradient(circle at 34% 28%,#c6b8ff 0,#7c63e6 26%,#3a6fd8 52%,#1a9c9a 78%,#0d5a55 100%);border:1.5px solid rgba(214,206,255,.5);box-shadow:0 0 0 10px rgba(124,99,230,.1),0 0 70px rgba(110,110,255,.35),0 0 140px rgba(47,213,192,.22),inset 0 0 44px rgba(255,255,255,.16);animation:breathe 4.2s ease-in-out infinite;position:relative;overflow:hidden}
+@keyframes breathe{50%{box-shadow:0 0 0 14px rgba(124,99,230,.14),0 0 100px rgba(110,110,255,.5),0 0 180px rgba(47,213,192,.32),inset 0 0 54px rgba(255,255,255,.22)}}
+.orb svg{position:absolute;inset:0;width:100%;height:100%}
+.orb b{position:relative;font:600 2.5em "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;text-shadow:0 2px 18px rgba(20,10,60,.35)}
+.orb span{position:relative;font-size:.85em;color:#eef0ff}
+.lab{position:absolute;left:var(--x);top:var(--y);display:flex;align-items:center;gap:12px;max-width:292px;padding:8px 18px 8px 8px;border-radius:999px;background:rgba(9,38,34,.55);border:1px solid rgba(170,190,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 8px 30px rgba(0,0,0,.18);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:.96em;font-weight:500;line-height:1.25;color:#f1f6f5}
+.lab.r{translate:0 -50%}
+.lab.l{translate:-100% -50%;flex-direction:row-reverse;text-align:right;padding:8px 8px 8px 18px}
+.lab[data-step]{transform:translateY(12px)}
+.lab[data-step].on{transform:none}
+.lab .li{width:36px;height:36px;flex:none;border-radius:50%;display:grid;place-items:center;color:#bff3ea;background:linear-gradient(135deg,rgba(155,123,255,.28),rgba(47,213,192,.22));border:1px solid rgba(190,200,255,.3)}
+.lab svg.i{width:18px;height:18px}
+.pz{position:absolute;left:0;top:0;width:7px;height:7px;border-radius:50%;background:#eaf7ff;box-shadow:0 0 8px 3px rgba(130,170,255,.55),0 0 2px 1px #fff;offset-path:var(--p);offset-rotate:0deg;offset-anchor:center;opacity:0}
+.s1 .pz{animation:pz 4.2s cubic-bezier(.45,.05,.55,.95) var(--d,0s) infinite}
+@keyframes pz{0%{offset-distance:0%;opacity:0}12%{opacity:.95}80%{opacity:.85}100%{offset-distance:100%;opacity:0}}
+.rm .pz,.rm .wave{display:none}
+.close1{position:absolute;left:140px;right:140px;top:732px;text-align:center;font:600 2em "Inter Tight",Inter,sans-serif;letter-spacing:-.02em}
+.close2{position:absolute;left:140px;right:140px;top:792px;text-align:center;font-size:1.2em}
+/* 03 what is supershyft */
+.ws{display:grid;align-content:center;height:640px;max-width:1150px}
+.ws h2{font-size:3.2em}
+.about{font:500 1.75em/1.4 "Inter Tight",Inter,sans-serif;letter-spacing:-.01em;margin-top:40px}
+.about2{font-size:1.4em;line-height:1.6;margin-top:28px;color:var(--mutl);padding-left:28px;border-left:4px solid var(--teal)}
+/* 03b what is bio-ai */
+#what-is-bio-ai h2{display:flex;align-items:center;gap:22px;font-size:3em}
+.hic{width:76px;height:76px}
+.hic svg.i{width:36px;height:36px}
+.biop{font-size:1.4em;line-height:1.6;margin-top:36px;max-width:46em;color:#dcebe6}
+.feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:56px}
+.feats div{display:grid;gap:16px;align-content:start;padding:26px 24px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid var(--lined);font-size:1.1em;line-height:1.45}
+.feats .ic{width:56px;height:56px}
+.feats svg.i{width:26px;height:26px}
+/* 04 connected experience: horizontal neural tree */
+#what-we-do{background:radial-gradient(ellipse 75% 65% at 45% 55%,#0f3d36 0,#082b25 58%,#061f1b 100%)}
+.tagl{font:500 1.45em "Inter Tight",Inter,sans-serif;color:var(--mint);margin-top:.6em;letter-spacing:-.01em}
+.net{position:absolute;inset:0;pointer-events:none}
+.net>svg{position:absolute;inset:0;width:1600px;height:900px}
+.net path[data-step]{transition:stroke-dashoffset var(--dur,1.2s) cubic-bezier(.45,.05,.25,1) var(--d,0s)}
+.src{transform-box:fill-box;transform-origin:center;animation:srcb 4s ease-in-out infinite}
+@keyframes srcb{50%{transform:scale(1.18);opacity:.75}}
+.stages{position:absolute;left:140px;right:140px;top:474px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px;text-align:center}
+.stg{display:grid;justify-items:center;align-content:start}
+.gf{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;color:#c4f5ec;border:1.5px solid transparent;background:linear-gradient(rgba(9,38,34,.82),rgba(9,38,34,.82)) padding-box,linear-gradient(135deg,#a48bff,#4f8dff 50%,#34d6c2) border-box;box-shadow:0 0 26px rgba(95,120,255,.22),inset 0 0 18px rgba(52,214,194,.1);animation:gfb 4.6s ease-in-out infinite}
+@keyframes gfb{50%{box-shadow:0 0 40px rgba(95,120,255,.36),inset 0 0 22px rgba(52,214,194,.18)}}
+.gf svg.i{width:36px;height:36px}
+.stx{margin-top:22px}
+.stx[data-step]{transform:none}
+.sn{display:block;font-size:.78em;font-weight:600;color:#7fd9cb;letter-spacing:.04em;margin-bottom:6px}
+.stx h3{font:700 1.5em "Inter Tight",Inter,sans-serif;letter-spacing:-.01em;color:#fff}
+.stx p{margin-top:10px;font-size:1em;line-height:1.5;color:#a9d8cf}
+.npz{position:absolute;left:0;top:0;width:6px;height:6px;border-radius:50%;background:#eaf7ff;box-shadow:0 0 8px 3px rgba(130,170,255,.5),0 0 2px 1px #fff;offset-path:var(--p);offset-rotate:0deg;offset-anchor:center;opacity:0}
+.s1 .npz{animation:pz var(--t,4.4s) cubic-bezier(.45,.05,.55,.95) var(--d,0s) infinite}
+.rm .npz{display:none}
+/* 05 research */
+.rs{display:grid;grid-template-columns:400px minmax(0,1fr);gap:64px;margin-top:34px}
+.paper{height:560px;border-radius:6px;overflow:hidden;background:#fff;box-shadow:16px 16px 0 rgba(0,0,0,.25)}
+.paper img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.trust{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:99px;background:rgba(47,180,162,.18);border:1px solid var(--mint);color:var(--mint);font-weight:600;font-size:1.02em}
+.pts{display:grid;gap:26px;margin-top:34px}
+.pts>div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start;padding-bottom:24px;border-bottom:1px solid var(--lined)}
+.pts .ic{width:56px;height:56px}
+.pts strong{display:block;font:600 1.3em "Inter Tight",Inter,sans-serif;letter-spacing:-.01em;margin-bottom:8px}
+.pts p{font-size:1.12em;line-height:1.5;max-width:34em}
+.closing{margin-top:30px;font:600 2em "Inter Tight",Inter,sans-serif;letter-spacing:-.02em}
+.closing em{font-style:normal;color:var(--magl)}
+/* 06 clients */
+.logos{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:34px}
+.logo{flex:0 0 calc((100% - 80px)/6);height:110px;border-radius:14px;background:#fff;border:1px solid var(--linel);display:grid;place-items:center;padding:14px 22px}
+.logo img{max-width:100%;max-height:78px;object-fit:contain;display:block}
+/* 07 answers */
+.ans{display:grid;align-content:center;height:640px;max-width:1180px}
+.ans h2{font-size:3.1em}
+.quote{font-size:1.75em;line-height:1.5;margin-top:44px;padding-left:32px;border-left:4px solid var(--teal)}
+.quote em{font-style:normal;color:var(--mag);font-weight:600}
+/* 08 value */
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:48px}
+.cols3 .hd{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.cols3 .ic{width:56px;height:56px}
+.cols3 h3{font-size:1.35em}
+.cols3 ul.tick{font-size:1.1em}
+.impact{margin-top:56px;padding:30px 36px;border-radius:20px;background:rgba(47,180,162,.12);border:1px solid rgba(168,230,218,.3);font:600 1.7em/1.3 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em}
+.impact b{display:inline-block;color:#062019;background:var(--magl);border-radius:10px;padding:0 .3em;font-weight:700}
+/* 09 trust */
+.pol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;margin-top:150px;text-align:center}
+.pol>div{display:grid;justify-items:center;align-content:start;gap:14px}
+.pol svg,.pol img{width:170px;height:170px;object-fit:contain;margin-bottom:12px}
+.pol .disp{font-size:1.7em;color:var(--ink)}
+.pol .st{color:var(--mag);font-size:1.2em}
+.pol .ex{font-size:.95em;color:var(--mutl);max-width:15em}
+/* 10 close */
+.cl{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:48px;height:680px;align-items:center}
+.cta{display:inline-flex;align-items:center;gap:12px;margin-top:34px;padding:16px 26px;border-radius:99px;background:var(--teal);color:#062019;font-weight:600;font-size:1.12em;text-decoration:none}
+.contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px;margin-top:44px;font-size:1.3em}
+.contact div{display:flex;align-items:center;gap:14px}
+.contact a{color:inherit;text-decoration:none;border-bottom:1px solid var(--lined)}
+.contact .ic{width:46px;height:46px}
+/* chrome */
+.bar{display:flex;align-items:center;gap:10px;padding:8px max(16px,2vw);background:var(--deep);border-top:1px solid rgba(168,230,218,.12);font-size:14px}
+.bar button{font:500 14px Inter,sans-serif;color:#dcebe6;background:rgba(255,255,255,.06);border:1px solid rgba(168,230,218,.2);border-radius:10px;min-height:40px;min-width:44px;padding:0 14px;cursor:pointer}
+.bar button:hover{background:rgba(255,255,255,.12)}
+.bar button:focus-visible,.rev:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+.bar button[aria-pressed=true]{background:rgba(47,180,162,.25);border-color:var(--mint)}
+.jw{position:relative}
+.bar button.cnt{font-variant-numeric:tabular-nums;min-width:86px;text-align:center;background:transparent;border-color:transparent}
+.bar button.cnt:hover,.bar button.cnt[aria-expanded=true]{background:rgba(255,255,255,.08);border-color:rgba(168,230,218,.25)}
+.jmenu{position:absolute;left:0;bottom:calc(100% + 10px);width:300px;max-height:60vh;overflow:auto;padding:6px;border-radius:14px;background:rgba(10,32,28,.96);border:1px solid rgba(168,230,218,.2);box-shadow:0 20px 50px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);z-index:10}
+.jmenu[hidden]{display:none}
+.bar .jmenu button{display:flex;gap:12px;align-items:center;width:100%;min-height:40px;padding:0 12px;border:0;border-radius:9px;background:transparent;text-align:left;font:500 14px Inter,sans-serif;color:#dcebe6}
+.bar .jmenu button:hover,.bar .jmenu button:focus-visible{background:rgba(47,180,162,.18);outline:none}
+.bar .jmenu button[aria-current=true]{background:rgba(47,180,162,.28);color:#fff}
+.jmenu b{font-weight:600;color:#7fd9cb;font-variant-numeric:tabular-nums;min-width:22px}
+.prog{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.1);overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--teal);transition:width .4s}
+#notes{position:fixed;top:0;right:0;bottom:57px;width:min(420px,92vw);background:#0e231e;border-left:1px solid rgba(168,230,218,.2);padding:24px 26px;overflow:auto;transform:translateX(105%);transition:transform .35s ease;z-index:5}
+#notes.open{transform:none}
+#notes h2{font-size:22px;margin-bottom:16px}
+#notes h4{margin:20px 0 6px;font-size:13px;color:var(--mint);font-weight:600}
+#notes p,#notes li{font-size:15px;line-height:1.55;color:#dcebe6}
+#notes ul{padding-left:18px;margin:0}
+#notes li{margin-bottom:8px}
+#notes .x{float:right;font:500 14px Inter;color:#dcebe6;background:transparent;border:1px solid rgba(168,230,218,.3);border-radius:10px;min-height:40px;padding:0 14px;cursor:pointer}
+#notes .keys{margin-top:24px;font-size:13px;color:var(--mutd)}
+/* apple-style polish: calmer surfaces, sharper type, fewer boxes */
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+.slide{background:radial-gradient(ellipse 80% 70% at 70% 30%,#0f3832 0,#0a2723 45%,#061714 100%);color:#f5f7f6}
+.slide.light{background:#fbfbfd;color:#1d1d1f}
+#trust.slide.light{background:#fff}
+.mut{color:#9db5af}
+.light .mut{color:#6e6e73}
+h1,h2{font-weight:600;letter-spacing:-.038em;line-height:1.04}
+.slide:not(.light) h2,#contact h1{background:linear-gradient(180deg,#fff 35%,#c4ebe2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.slide.light h2{color:#1d1d1f}
+h3{letter-spacing:-.022em}
+.ic{border:1px solid rgba(168,230,218,.22);background:rgba(255,255,255,.04)}
+.light .ic{background:#fff;border:1px solid #e3e6e8;color:#0d7a6c}
+ul.tick{gap:12px}
+ul.tick li::before{width:6px;height:6px;margin-top:.62em}
+/* 03 */
+.ws h2{font-size:3.6em}
+.about{font:500 1.7em/1.38 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;color:#1d1d1f}
+.about2{font-size:1.32em;color:#6e6e73;border-left:0;padding-left:0;padding-top:26px;border-top:1px solid #e5e5ea;max-width:46em}
+/* 04 */
+#what-is-bio-ai h2{font-size:3.4em}
+.biop{color:#c9d8d4;font-size:1.36em;line-height:1.55}
+.feats div{border:0;background:rgba(255,255,255,.045);border-radius:22px;padding:28px 26px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.feats .ic{border-color:rgba(168,230,218,.2)}
+/* 06 */
+.paper{border-radius:14px;box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.06)}
+.trust{background:transparent;border:1px solid rgba(168,230,218,.35);font-weight:500}
+.pts>div{border-bottom:1px solid rgba(255,255,255,.08)}
+.pts strong{font-weight:600;letter-spacing:-.02em}
+.closing{font-weight:600;letter-spacing:-.03em}
+/* 07 */
+.logos{gap:14px}
+.logo{border:0;border-radius:18px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.04),0 6px 18px rgba(0,0,0,.05)}
+/* 08 */
+.ans h2{font-size:3.5em}
+.quote{border-left:0;padding-left:0;color:#3a3a3c;font-size:1.7em;line-height:1.48;letter-spacing:-.01em}
+.quote em{color:#c2185b;font-weight:600}
+/* 09 */
+.cols3 .ic{border-color:rgba(168,230,218,.2)}
+.cols3 ul.tick{color:#c9d8d4}
+.impact{font-size:1.9em;margin-top:64px;background:transparent;border:0;border-top:1px solid rgba(255,255,255,.1);border-radius:0;padding:30px 0 0;font-weight:600;letter-spacing:-.03em}
+/* 10 */
+.pol .disp{font-weight:600;letter-spacing:-.025em;color:#1d1d1f}
+.pol .st{color:#c2185b;font-weight:500}
+.pol .ex{color:#6e6e73}
+/* 11 */
+.cta{background:#fff;color:#0a2723;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.contact .ic{border-color:rgba(168,230,218,.2)}
+.contact a{border-bottom-color:rgba(255,255,255,.15)}
+/* reader mode, below 860px */
+.reader body{overflow:auto;height:auto}
+.reader #app{display:block;height:auto}
+.reader #vp{overflow:visible}
+.reader .stage{position:static;width:auto;height:auto;transform:none!important}
+.reader .slide{position:relative;width:auto;height:auto;opacity:1;visibility:visible;padding:92px 18px 48px;font-size:15px}
+.reader .lg-m{left:18px;top:22px;width:54px;height:54px}
+.reader [data-step]{opacity:1!important;transform:none!important;stroke-dashoffset:0!important;transition:none!important}
+.reader h1{font-size:1.95em}
+.reader h2{font-size:2em}
+.reader .rev{top:36px;right:18px}
+.reader .hero,.reader .rs,.reader .cl,.reader .ans{grid-template-columns:minmax(0,1fr);height:auto}
+.reader .hv{zoom:.46;justify-self:start}
+.reader .hero{margin-top:0}
+.reader .hero h1{font-size:2.2em}
+.reader #hpz{display:none}
+.reader .proof,.reader .contact,.reader .pol{grid-template-columns:repeat(2,minmax(0,1fr))}
+.reader .feats,.reader .cols3{grid-template-columns:minmax(0,1fr);gap:22px}
+.reader .ln{display:none}
+.reader .eco{position:relative;padding-top:210px}
+.reader .eco>svg,.reader .amb,.reader #pulses,.reader .net>svg,.reader #npulses{display:none}
+.reader .net{position:static}
+.reader .stages{position:static;margin-top:28px;grid-template-columns:minmax(0,1fr);gap:22px;text-align:left}
+.reader .stg{grid-template-columns:auto 1fr;gap:16px;justify-items:start;align-items:start}
+.reader .gf{width:60px;height:60px}
+.reader .stx{margin-top:0}
+.reader .orb-w{left:50%;top:20px;margin:0 0 0 -90px;width:180px;height:180px}
+.reader #bmods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.reader .lab{position:static;translate:none;max-width:none;flex-direction:row;text-align:left;padding:8px 14px 8px 8px;border-radius:14px;font-size:.95em}
+.reader .close1,.reader .close2{position:static;margin-top:22px;text-align:left}
+.reader .close1{font-size:1.5em}
+.reader .paper{height:420px}
+.reader .ans h2,.reader .ws h2{font-size:2em}
+.reader .ws{height:auto}
+.reader .about{font-size:1.3em}
+.reader .about2{font-size:1.1em}
+.reader #what-is-bio-ai h2{font-size:1.8em}
+.reader .biop{font-size:1.1em}
+.reader .quote{font-size:1.2em}
+.reader .pol svg,.reader .pol img{width:110px;height:110px}
+.reader .impact{font-size:1.3em}
+.reader .logo{flex-basis:calc((100% - 16px)/2);height:86px}
+.reader .logo img{max-height:58px}
+.reader .bar .nav{display:none}
+.reader .bar{position:sticky;bottom:0}
+@media print{@page{size:1600px 900px;margin:0}html,body{height:auto;overflow:visible}.bar,#notes{display:none}#app{display:block}#vp{overflow:visible}.stage{position:static;transform:none!important;height:auto}.slide{position:relative;opacity:1;visibility:visible;break-after:page}[data-step]{opacity:1!important;transform:none!important;stroke-dashoffset:0!important;transition:none!important}.pz,.wave,.npz,.hpz{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<radialGradient id="gCore"><stop offset="0" stop-color="#cdfff2"/><stop offset=".45" stop-color="#2fb4a2" stop-opacity=".7"/><stop offset="1" stop-color="#2fb4a2" stop-opacity="0"/></radialGradient>
+<linearGradient id="gBlood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7aa6"/><stop offset="1" stop-color="#a5124b"/></linearGradient>
+</defs>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3c3 4.5 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 3-6.5 6-11z"/><path d="M9.5 14.5a2.6 2.6 0 0 0 2.5 2.5"/></symbol>
+<symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M5 19l8-8"/></symbol>
+<symbol id="i-fit" viewBox="0 0 24 24"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18h2"/></symbol>
+<symbol id="i-dash" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 16v-3M11 16V9M15 16v-5"/></symbol>
+<symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/></symbol>
+<symbol id="i-core" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M7 15l4-4 3 3 5-6"/></symbol>
+<symbol id="i-steth" viewBox="0 0 24 24"><path d="M6 3v6a5 5 0 0 0 10 0V3"/><path d="M11 14v2a4 4 0 0 0 8 0v-3"/><circle cx="19" cy="11" r="2"/></symbol>
+<symbol id="i-org" viewBox="0 0 24 24"><path d="M4 21V5l8-3 8 3v16"/><path d="M9 21v-4h6v4M8 8h1M15 8h1M8 12h1M15 12h1"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1-3.5 3.5-5.5 6.5-5.5s5.5 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5c1.8.6 3 2.6 3.5 5.5"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M8.5 11h5"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></symbol>
+<symbol id="i-call" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></symbol>
+<symbol id="i-at" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M16 12v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<div id="app">
+<div id="vp"><div class="stage" id="stage">
+
+<!-- 01 -->
+<section class="slide" id="hero" data-title="Beyond annual health checkups">
+  <div class="hero">
+    <div class="hcopy">
+      <h1 data-step="0">Beyond annual health checkups. Towards measurable health outcomes.</h1>
+      <p class="hsub" data-step="0" style="--d:.35s">Transform routine corporate diagnostics into personalized health risks, actionable insights and measurable health KPIs.</p>
+    </div>
+    <div class="hv">
+      <svg class="hvs" viewBox="0 0 740 620" aria-hidden="true">
+        <defs>
+          <linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".16"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#ffffff" stop-opacity=".14"/></linearGradient>
+          <linearGradient id="blood" x1="0" x2="1"><stop offset="0" stop-color="#7a0f2b"/><stop offset=".45" stop-color="#c0223f"/><stop offset="1" stop-color="#6d0c25"/></linearGradient>
+          <linearGradient id="serum" x1="0" x2="1"><stop offset="0" stop-color="#d9a930"/><stop offset=".5" stop-color="#f6d77a"/><stop offset="1" stop-color="#c99a28"/></linearGradient>
+          <linearGradient id="rack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3d39"/><stop offset="1" stop-color="#14211e"/></linearGradient>
+          <linearGradient id="gStream" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="470" y2="0"><stop offset="0" stop-color="#ff6b8b"/><stop offset=".45" stop-color="#a48bff"/><stop offset="1" stop-color="#34d6c2"/></linearGradient>
+          <radialGradient id="gFloor"><stop offset="0" stop-color="#34d6c2" stop-opacity=".16"/><stop offset="1" stop-color="#34d6c2" stop-opacity="0"/></radialGradient>
+        </defs>
+        <ellipse cx="370" cy="560" rx="360" ry="26" fill="url(#gFloor)"/>
+        <g data-step="1" class="sc">
+          <ellipse cx="112" cy="452" rx="100" ry="10" fill="#000" opacity=".35"/>
+          <g>
+      <rect x="34" y="176" width="34" height="214" rx="17" fill="url(#glass)" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/>
+      <clipPath id="tc0"><rect x="36" y="178" width="30" height="210" rx="15"/></clipPath>
+      <g clip-path="url(#tc0)"><rect class="liq" x="34" y="237" width="34" height="214" fill="url(#blood)"/></g>
+      <rect x="40" y="202" width="5" height="154" rx="2.5" fill="#fff" opacity=".28"/>
+      <rect x="37" y="246" width="28" height="74" rx="3" fill="#f7f8f6" opacity=".92"/>
+      <g stroke="#1d2b28" stroke-width="1.4" opacity=".7"><path d="M42 258v28M45 258v28M49 258v28M51 258v28M55 258v28M59 258v28"/></g>
+      <rect x="42" y="294" width="18" height="3" rx="1.5" fill="#9aa7a3"/><rect x="42" y="302" width="12" height="3" rx="1.5" fill="#c3ccc9"/>
+      <rect x="31" y="146" width="40" height="38" rx="9" fill="#b9a6ff"/><rect x="31" y="146" width="40" height="13" rx="6" fill="#fff" opacity=".22"/><rect x="34" y="178" width="34" height="6" fill="rgba(0,0,0,.18)"/>
+    </g><g>
+      <rect x="78" y="176" width="34" height="214" rx="17" fill="url(#glass)" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/>
+      <clipPath id="tc1"><rect x="80" y="178" width="30" height="210" rx="15"/></clipPath>
+      <g clip-path="url(#tc1)"><rect class="liq" x="78" y="261" width="34" height="214" fill="url(#blood)"/></g>
+      <rect x="84" y="202" width="5" height="154" rx="2.5" fill="#fff" opacity=".28"/>
+      <rect x="81" y="246" width="28" height="74" rx="3" fill="#f7f8f6" opacity=".92"/>
+      <g stroke="#1d2b28" stroke-width="1.4" opacity=".7"><path d="M86 258v28M89 258v28M93 258v28M95 258v28M99 258v28M103 258v28"/></g>
+      <rect x="86" y="294" width="18" height="3" rx="1.5" fill="#9aa7a3"/><rect x="86" y="302" width="12" height="3" rx="1.5" fill="#c3ccc9"/>
+      <rect x="75" y="146" width="40" height="38" rx="9" fill="#e3423b"/><rect x="75" y="146" width="40" height="13" rx="6" fill="#fff" opacity=".22"/><rect x="78" y="178" width="34" height="6" fill="rgba(0,0,0,.18)"/>
+    </g><g>
+      <rect x="122" y="176" width="34" height="214" rx="17" fill="url(#glass)" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/>
+      <clipPath id="tc2"><rect x="124" y="178" width="30" height="210" rx="15"/></clipPath>
+      <g clip-path="url(#tc2)"><rect x="122" y="272" width="34" height="214" fill="url(#serum)"/><rect x="122" y="342" width="34" height="14" fill="#e8ecef" opacity=".85"/><rect x="122" y="356" width="34" height="214" fill="url(#blood)"/></g>
+      <rect x="128" y="202" width="5" height="154" rx="2.5" fill="#fff" opacity=".28"/>
+      <rect x="125" y="246" width="28" height="74" rx="3" fill="#f7f8f6" opacity=".92"/>
+      <g stroke="#1d2b28" stroke-width="1.4" opacity=".7"><path d="M130 258v28M133 258v28M137 258v28M139 258v28M143 258v28M147 258v28"/></g>
+      <rect x="130" y="294" width="18" height="3" rx="1.5" fill="#9aa7a3"/><rect x="130" y="302" width="12" height="3" rx="1.5" fill="#c3ccc9"/>
+      <rect x="119" y="146" width="40" height="38" rx="9" fill="#f2c14e"/><rect x="119" y="146" width="40" height="13" rx="6" fill="#fff" opacity=".22"/><rect x="122" y="178" width="34" height="6" fill="rgba(0,0,0,.18)"/>
+    </g><g>
+      <rect x="166" y="176" width="34" height="214" rx="17" fill="url(#glass)" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/>
+      <clipPath id="tc3"><rect x="168" y="178" width="30" height="210" rx="15"/></clipPath>
+      <g clip-path="url(#tc3)"><rect class="liq" x="166" y="249" width="34" height="214" fill="url(#blood)"/></g>
+      <rect x="172" y="202" width="5" height="154" rx="2.5" fill="#fff" opacity=".28"/>
+      <rect x="169" y="246" width="28" height="74" rx="3" fill="#f7f8f6" opacity=".92"/>
+      <g stroke="#1d2b28" stroke-width="1.4" opacity=".7"><path d="M174 258v28M177 258v28M181 258v28M183 258v28M187 258v28M191 258v28"/></g>
+      <rect x="174" y="294" width="18" height="3" rx="1.5" fill="#9aa7a3"/><rect x="174" y="302" width="12" height="3" rx="1.5" fill="#c3ccc9"/>
+      <rect x="163" y="146" width="40" height="38" rx="9" fill="#8fd3c4"/><rect x="163" y="146" width="40" height="13" rx="6" fill="#fff" opacity=".22"/><rect x="166" y="178" width="34" height="6" fill="rgba(0,0,0,.18)"/>
+    </g>
+          <rect x="18" y="300" width="188" height="22" rx="6" fill="url(#rack)" stroke="rgba(255,255,255,.12)"/>
+          <rect x="18" y="420" width="188" height="26" rx="6" fill="url(#rack)" stroke="rgba(255,255,255,.12)"/>
+          <rect x="24" y="322" width="8" height="98" fill="#1b2a27"/><rect x="192" y="322" width="8" height="98" fill="#1b2a27"/>
+        </g>
+        <path d="M208 304C226 284 238 324 257 304" pathLength="1" stroke="url(#gStream)" stroke-width="1.8" fill="none" opacity=".7" data-step="1" style="--d:1.1s"/>
+        <path d="M408 300C430 280 446 320 470 300" pathLength="1" stroke="url(#gStream)" stroke-width="1.8" fill="none" opacity=".7" data-step="1" style="--d:2.4s"/>
+      </svg>
+      <div id="hpz"></div>
+      <div class="eng sc" data-step="1" style="--d:1.7s"><div class="eng-o"><b>BIO-AI</b><span>engine</span></div></div>
+      <div class="phone" data-step="1" style="--d:2.6s">
+        <div class="ph-btn a"></div><div class="ph-btn b"></div><div class="ph-btn c"></div>
+        <div class="ph-scr">
+          <div class="ph-sb"><span>9:41</span><i class="isl"></i><span class="sbi"><svg viewBox="0 0 40 12"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="1" width="3" height="11" rx="1"/><rect x="23" y="1.5" width="15" height="9" rx="2.5" fill="none" stroke="currentColor"/><rect x="25" y="3.5" width="10" height="5" rx="1"/></svg></span></div>
+          <img src="assets/app-home.png" alt="Supershyft BIO-AI app home screen showing metabolic age and health span scores">
+          <i class="gloss"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="proof">
+    <div data-step="2"><span class="ic"><svg class="i"><use href="#i-drop"/></svg></span><span>88+ blood biomarkers</span></div>
+    <div data-step="2" style="--d:.3s"><span class="ic"><svg class="i"><use href="#i-doc"/></svg></span>Personalized BIO-AI report</div>
+    <div data-step="2" style="--d:.6s"><span class="ic"><svg class="i"><use href="#i-leaf"/></svg></span>Nutrition and lifestyle guidance</div>
+    <div data-step="2" style="--d:.9s"><span class="ic"><svg class="i"><use href="#i-chart"/></svg></span>Ongoing health tracking</div>
+  </div>
+</section>
+
+<!-- 02 -->
+<section class="slide" id="ecosystem" data-title="BIO-AI connects every part">
+  <div class="eco">
+    <svg viewBox="0 0 1600 900" aria-hidden="true">
+      <defs>
+        <radialGradient id="gNode"><stop offset="0" stop-color="#e9fbff" stop-opacity=".9"/><stop offset=".35" stop-color="#7fb6ff" stop-opacity=".45"/><stop offset="1" stop-color="#2fd5c0" stop-opacity="0"/></radialGradient>
+        <radialGradient id="gAura"><stop offset="0" stop-color="#7c63e6" stop-opacity=".28"/><stop offset=".55" stop-color="#2fd5c0" stop-opacity=".08"/><stop offset="1" stop-color="#2fd5c0" stop-opacity="0"/></radialGradient>
+        <g id="grads"></g>
+      </defs>
+      <g id="amb"></g>
+      <circle cx="800" cy="372" r="300" fill="url(#gAura)" data-step="0"/>
+      <g data-step="0" style="--d:.3s" fill="none">
+        <circle class="halo" cx="800" cy="372" r="146" stroke="#b9a6ff" stroke-opacity=".28" stroke-width="1"/>
+        <circle class="halo b" cx="800" cy="372" r="176" stroke="#5fd9cb" stroke-opacity=".18" stroke-width="1" stroke-dasharray="2 7"/>
+      </g>
+      <circle class="wave a" cx="800" cy="372" r="118" fill="none" stroke="#a99bff" stroke-width="1.5"/>
+      <circle class="wave b" cx="800" cy="372" r="118" fill="none" stroke="#5fd9cb" stroke-width="1.5"/>
+      <g id="tree" fill="none" stroke-linecap="round"></g>
+      <g id="nodes"></g>
+    </svg>
+    <div id="pulses"></div>
+    <div class="orb-w sc" data-step="0"><div class="orb">
+      <svg viewBox="0 0 228 228" aria-hidden="true"><g stroke="#ffffff" stroke-opacity=".22" stroke-width="1" fill="#ffffff" fill-opacity=".45"><path d="M60 146L100 114L138 156L174 100M100 114L116 68L174 100M116 68L70 88L60 146" fill="none"/><circle cx="60" cy="146" r="2.5"/><circle cx="100" cy="114" r="2.5"/><circle cx="138" cy="156" r="2.5"/><circle cx="174" cy="100" r="2.5"/><circle cx="116" cy="68" r="2.5"/><circle cx="70" cy="88" r="2.5"/></g></svg>
+      <b>BIO-AI</b><span>Connects every part</span>
+    </div></div>
+    <div id="bmods"></div>
+  </div>
+  <p class="close1" data-step="2">Supershyft helps you prevent and predict health risk.</p>
+  <p class="close2 mut" data-step="2" style="--d:.6s">Get your BIO-AI assessment done wherever you are.</p>
+</section>
+
+<!-- 03 -->
+<section class="slide light" id="what-is-supershyft" data-title="What is Supershyft">
+  <div class="ws">
+    <h2 data-step="0">What is Supershyft?</h2>
+    <p class="about" data-step="1">Supershyft is a preventive-health company that combines diagnostic testing, a BIO-AI interpretation layer and personalized guidance in one employee health programme.</p>
+    <p class="about2" data-step="2">We started because we noticed most people only read the markers a lab report highlights in bold, skimming past the rest and the early signs underneath. We built BIO-AI to change that by helping every individual understand their report in a far simpler way.</p>
+  </div>
+</section>
+
+<!-- 03b -->
+<section class="slide" id="what-is-bio-ai" data-title="What is BIO-AI">
+  <h2 data-step="0">What is BIO-AI?</h2>
+  <p class="biop" data-step="1">Our proprietary AI model is built on 25 years of research and data from over 8 lakh Indians, and is backed by IIT Bombay. It is not a wrapper built on ChatGPT, Claude, or any other AI model. We developed it entirely in-house, long before generative AI went mainstream.</p>
+  <div class="feats">
+    <div data-step="2"><span class="ic"><svg class="i"><use href="#i-flask"/></svg></span>Fully developed in-house, with 25 years of medical research alongside IIT Bombay</div>
+    <div data-step="2" style="--d:.2s"><span class="ic"><svg class="i"><use href="#i-core"/></svg></span>Zero dependency on generic LLMs such as ChatGPT, Grok or Gemini</div>
+    <div data-step="2" style="--d:.4s"><span class="ic"><svg class="i"><use href="#i-steth"/></svg></span>Self-learning system with continuous medical expert oversight</div>
+    <div data-step="2" style="--d:.6s"><span class="ic"><svg class="i"><use href="#i-globe"/></svg></span>India-specific biological reference ranges, not outdated Western standards</div>
+  </div>
+</section>
+
+<!-- 04 -->
+<section class="slide" id="what-we-do" data-title="What we do">
+  <h2 data-step="0">One connected preventive-health experience.</h2>
+  <p class="tagl" data-step="0" style="--d:.35s">From compliance-driven checkups to action-driven healthcare.</p>
+  <div class="net">
+    <svg viewBox="0 0 1600 900" aria-hidden="true">
+      <defs>
+        <linearGradient id="gTrunk" gradientUnits="userSpaceOnUse" x1="150" y1="0" x2="1460" y2="0"><stop offset="0" stop-color="#a48bff"/><stop offset=".5" stop-color="#4f8dff"/><stop offset="1" stop-color="#34d6c2"/></linearGradient>
+        <radialGradient id="gSrc"><stop offset="0" stop-color="#e2dcff" stop-opacity=".95"/><stop offset=".3" stop-color="#9b7bff" stop-opacity=".55"/><stop offset="1" stop-color="#4f8dff" stop-opacity="0"/></radialGradient>
+        <g id="bgr"></g>
+      </defs>
+      <g id="namb"></g>
+      <g data-step="0" style="--d:.6s"><circle class="src" cx="150" cy="380" r="46" fill="url(#gSrc)"/><circle cx="150" cy="380" r="5" fill="#f3f0ff"/></g>
+      <g id="ntree" fill="none" stroke-linecap="round"></g>
+      <g id="nnodes"></g>
+    </svg>
+    <div id="npulses"></div>
+    <div class="stages" id="stages"><div class="stg"><span class="gf sc" data-step="1" style="--d:var(--di0)"><svg class="i"><use href="#i-flask"/></svg></span><div class="stx" data-step="1" style="--d:var(--dt0)"><span class="sn">01</span><h3>Diagnose</h3><p>Coordinate comprehensive blood testing with handpicked parameters tailored to the Indian demographic.</p></div></div><div class="stg"><span class="gf sc" data-step="1" style="--d:var(--di1)"><svg class="i"><use href="#i-core"/></svg></span><div class="stx" data-step="1" style="--d:var(--dt1)"><span class="sn">02</span><h3>Interpret</h3><p>Convert biomarker results into BIO-AI-powered health insights and risk profiles.</p></div></div><div class="stg"><span class="gf sc" data-step="1" style="--d:var(--di2)"><svg class="i"><use href="#i-user"/></svg></span><div class="stx" data-step="1" style="--d:var(--dt2)"><span class="sn">03</span><h3>Personalize</h3><p>Provide individual nutrition, fitness and lifestyle recommendations.</p></div></div><div class="stg"><span class="gf sc" data-step="1" style="--d:var(--di3)"><svg class="i"><use href="#i-steth"/></svg></span><div class="stx" data-step="1" style="--d:var(--dt3)"><span class="sn">04</span><h3>Support</h3><p>Enable 1:1 doctor and nutrition consultations and targeted interventions, depending on the programme.</p></div></div><div class="stg"><span class="gf sc" data-step="1" style="--d:var(--di4)"><svg class="i"><use href="#i-chart"/></svg></span><div class="stx" data-step="1" style="--d:var(--dt4)"><span class="sn">05</span><h3>Track</h3><p>Support follow-ups, retesting and progress visibility over time.</p></div></div></div>
+  </div>
+</section>
+
+<!-- 05 -->
+<section class="slide" id="research" data-title="Research foundation">
+  <h2 data-step="0" style="font-size:2.6em">Built on research. Designed for real-world prevention.</h2>
+  <div class="rs">
+    <div class="paper" data-step="1"><img src="assets/paper-p1.jpg" alt="First page of the BIO-AI research paper"></div>
+    <div>
+      <span class="trust" data-step="2"><svg class="i"><use href="#i-check"/></svg>Trusted by doctors</span>
+      <div class="pts">
+        <div data-step="2" style="--d:.3s"><span class="ic"><svg class="i" style="width:26px;height:26px"><use href="#i-core"/></svg></span><div><strong>A systems-biology approach</strong><p class="mut">Reads blood parameters, body measurements, diet and lifestyle together, and scores risk for 8+ metabolic conditions on a simple 0 to 100 scale.</p></div></div>
+        <div data-step="2" style="--d:.6s"><span class="ic"><svg class="i" style="width:26px;height:26px"><use href="#i-check"/></svg></span><div><strong>Validated on 75,000+ profiles</strong><p class="mut">Tested on blood profiles from clinical studies and public data, with risk-prediction accuracy from 81% to 99.9% across conditions, and 98% for type 2 diabetes.</p></div></div>
+      </div>
+      <p class="closing" data-step="3">Built in India, by Indians, <em>for the world.</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- 06 -->
+<section class="slide light" id="clients" data-title="Who our clients are">
+  <h2 data-step="0">Trusted by teams across industries.</h2>
+  <p class="lead mut" data-step="0" style="--d:.3s;max-width:none;font-size:1.15em;margin-top:.6em">Experience across technology, media, creator-led businesses, consumer brands and institutional organizations.</p>
+  <div class="logos"><div class="logo" data-step="1" style="--d:0.00s"><img src="assets/clients/monke.png" alt="Monk-E"></div><div class="logo" data-step="1" style="--d:0.08s"><img src="assets/clients/snitch.png" alt="Snitch"></div><div class="logo" data-step="1" style="--d:0.16s"><img src="assets/clients/nvidia.png" alt="NVIDIA"></div><div class="logo" data-step="1" style="--d:0.24s"><img src="assets/clients/ddecor.png" alt="D'Decor"></div><div class="logo" data-step="1" style="--d:0.32s"><img src="assets/clients/wldd.png" alt="WLDD"></div><div class="logo" data-step="1" style="--d:0.40s"><img src="assets/clients/aurum.png" alt="Aurum"></div><div class="logo" data-step="2" style="--d:0.00s"><img src="assets/clients/indianarmy.png" alt="Indian Army"></div><div class="logo" data-step="2" style="--d:0.08s"><img src="assets/clients/celebal.png" alt="Celebal Technologies"></div><div class="logo" data-step="2" style="--d:0.16s"><img src="assets/clients/lg.png" alt="LG"></div><div class="logo" data-step="2" style="--d:0.24s"><img src="assets/clients/yrf.png" alt="Yash Raj Films"></div><div class="logo" data-step="2" style="--d:0.32s"><img src="assets/clients/finnet.png" alt="Finnet Media"></div><div class="logo" data-step="2" style="--d:0.40s"><img src="assets/clients/mnco.png" alt="MN&amp;Co. Chartered Accountants"></div><div class="logo" data-step="3" style="--d:0.00s"><img src="assets/clients/apollo.png" alt="Apollo Foundation"></div><div class="logo" data-step="3" style="--d:0.08s"><img src="assets/clients/forceone.png" alt="Force One"></div><div class="logo" data-step="3" style="--d:0.16s"><img src="assets/clients/scoopwhoop.png" alt="ScoopWhoop"></div><div class="logo" data-step="3" style="--d:0.24s"><img src="assets/clients/shipyaari.png" alt="Shipyaari"></div><div class="logo" data-step="3" style="--d:0.32s"><img src="assets/clients/bars.png" alt="Client logo"></div><div class="logo" data-step="3" style="--d:0.40s"><img src="assets/clients/nitin.png" alt="Nitin J Shetty &amp; Co"></div><div class="logo" data-step="4" style="--d:0.00s"><img src="assets/clients/kleanfit.png" alt="Kleanfit"></div><div class="logo" data-step="4" style="--d:0.08s"><img src="assets/clients/earlyseed.png" alt="Earlyseed Ventures"></div><div class="logo" data-step="4" style="--d:0.16s"><img src="assets/clients/basic.png" alt="BASIC"></div><div class="logo" data-step="4" style="--d:0.24s"><img src="assets/clients/grayopus.png" alt="Gray Opus"></div></div>
+</section>
+
+<!-- 07 -->
+<section class="slide light" id="answers" data-title="Numbers vs answers">
+  <div class="ans">
+    <div>
+      <h2 data-step="0">Diagnostics give you numbers. Supershyft gives you answers.</h2>
+      <p class="quote" data-step="1">A value can stay &ldquo;normal&rdquo; for three years in a row while the underlying risk doubles. We don't wait for fasting glucose to cross 126 or HbA1c to cross 6.5. We track the trajectory early, so we act <em>while the report still says normal, not after it says diabetic.</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- 08 -->
+<section class="slide" id="value" data-title="What your organization gets">
+  <h2 data-step="0" style="font-size:2.6em;max-width:22em">Move from routine health activities to personalized health intelligence.</h2>
+  <div class="cols3">
+    <div data-step="1"><div class="hd"><span class="ic"><svg class="i"><use href="#i-user"/></svg></span><h3>Employee value</h3></div><ul class="tick"><li>Better understanding of personal health</li><li>Personalized next steps</li><li>Access to relevant guidance and support</li></ul></div>
+    <div data-step="2"><div class="hd"><span class="ic"><svg class="i"><use href="#i-users"/></svg></span><h3>HR value</h3></div><ul class="tick"><li>Participation visibility</li><li>Aggregated workforce-health trends</li><li>Risk-area prioritization</li><li>Inputs for targeted wellness planning</li></ul></div>
+    <div data-step="3"><div class="hd"><span class="ic"><svg class="i"><use href="#i-org"/></svg></span><h3>Business value</h3></div><ul class="tick"><li>More structured preventive-health engagement</li><li>A measurable programme framework</li><li>Better-informed decisions about wellness investments</li></ul></div>
+  </div>
+  <p class="impact" data-step="4">Across the companies we have worked with, we have cumulatively reduced health risk by <b>X%</b> across <b>Y</b> people.</p>
+</section>
+
+<!-- 09 -->
+<section class="slide light" id="trust" style="background:#fff" data-title="Standards we follow">
+  <h2 data-step="0" style="font-size:2.6em">Built on trust. Backed by verifiable standards.</h2>
+  <div class="pol">
+    <div data-step="1">
+      <svg viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="66" fill="#283e72"/><circle cx="75" cy="75" r="54" fill="none" stroke="#c9d6f3" stroke-width="2" stroke-dasharray="3 5"/><text x="75" y="76" text-anchor="middle" fill="#fff" font-size="30" font-weight="700" font-family="'Inter Tight', Inter, sans-serif">ISO</text><rect x="43" y="86" width="64" height="22" rx="4" fill="none" stroke="#c9d6f3" stroke-width="1.5"/><text x="75" y="102" text-anchor="middle" fill="#c9d6f3" font-size="14" font-weight="600" font-family="Inter, sans-serif">27799</text></svg>
+      <span class="disp">ISO 27799</span><span class="st">Compliant</span><span class="ex">Health information security</span>
+    </div>
+    <div data-step="2">
+      <svg viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="66" fill="#283e72"/><circle cx="75" cy="75" r="54" fill="none" stroke="#c9d6f3" stroke-width="2" stroke-dasharray="3 5"/><text x="75" y="76" text-anchor="middle" fill="#fff" font-size="30" font-weight="700" font-family="'Inter Tight', Inter, sans-serif">ISO</text><rect x="43" y="86" width="64" height="22" rx="4" fill="none" stroke="#c9d6f3" stroke-width="1.5"/><text x="75" y="102" text-anchor="middle" fill="#c9d6f3" font-size="14" font-weight="600" font-family="Inter, sans-serif">27701</text></svg>
+      <span class="disp">ISO 27701</span><span class="st">Compliant</span><span class="ex">Privacy information management</span>
+    </div>
+    <div data-step="3">
+      <img src="assets/standards/nabl.png" alt="NABL mark">
+      <span class="disp">NABL</span><span class="st">Accredited</span><span class="ex">Laboratory quality</span>
+    </div>
+    <div data-step="4">
+      <img src="assets/standards/dpdp.png" alt="DPDP mark">
+      <span class="disp">DPDP</span><span class="st">Compliant</span><span class="ex">India's data protection law</span>
+    </div>
+    <div data-step="5">
+      <img src="assets/standards/hipaa.png" alt="HIPAA mark">
+      <span class="disp">HIPAA</span><span class="st">Compliant</span><span class="ex">US health data standard</span>
+    </div>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="slide" id="contact" data-title="Contact">
+  <div class="cl">
+    <div>
+      <h1 data-step="0" style="font-size:3.4em;max-width:15em">Stop measuring tests conducted. Start measuring health risks prevented.</h1>
+      <p class="lead mut" data-step="0" style="--d:.35s">Start with a BIO-AI Health Assessment for your team.</p>
+      <a class="cta" data-step="0" style="--d:.6s" href="https://www.supershyft.com" target="_blank" rel="noopener">Speak to Supershyft about a preventive-health programme for your organization<svg class="i"><use href="#i-arrow"/></svg></a>
+      <div class="contact" data-step="0" style="--d:.9s">
+        <div><span class="ic"><svg class="i"><use href="#i-globe"/></svg></span><a href="https://www.supershyft.com" target="_blank" rel="noopener">www.supershyft.com</a></div>
+        <div><span class="ic"><svg class="i"><use href="#i-mail"/></svg></span><a href="mailto:support@supershyft.com">support@supershyft.com</a></div>
+        <div><span class="ic"><svg class="i"><use href="#i-call"/></svg></span><span>+91 8209512559</span></div>
+        <div><span class="ic"><svg class="i"><use href="#i-at"/></svg></span><span>@supershyft</span></div>
+      </div>
+    </div>
+    <svg viewBox="0 0 470 470" style="width:100%;height:450px" aria-hidden="true">
+      <circle cx="235" cy="235" r="225" fill="none" stroke="#a8e6da" stroke-opacity=".12" stroke-width="2"/>
+      <circle cx="235" cy="235" r="175" fill="none" stroke="#a8e6da" stroke-opacity=".2" stroke-dasharray="2 10" stroke-width="2"/>
+      <circle cx="235" cy="235" r="160" fill="url(#gCore)" opacity=".45"/>
+      <defs><radialGradient id="gOrbC" cx=".34" cy=".28" r=".8"><stop offset="0" stop-color="#c6b8ff"/><stop offset=".28" stop-color="#7c63e6"/><stop offset=".55" stop-color="#3a6fd8"/><stop offset=".82" stop-color="#1a9c9a"/><stop offset="1" stop-color="#0d5a55"/></radialGradient></defs><circle cx="235" cy="235" r="96" fill="url(#gOrbC)" stroke="rgba(214,206,255,.45)" stroke-width="1.5"/>
+      <text x="235" y="246" text-anchor="middle" fill="#fff" font-size="34" font-weight="600" font-family="'Inter Tight', Inter, sans-serif">BIO-AI</text>
+      <g fill="#a8e6da" opacity=".7"><circle cx="410" cy="235" r="7"/><circle cx="235" cy="60" r="6"/><circle cx="111" cy="359" r="6"/><circle cx="359" cy="111" r="5" fill="#ff8db5"/><circle cx="60" cy="235" r="5"/><circle cx="359" cy="359" r="5"/></g>
+    </svg>
+  </div>
+</section>
+
+</div></div>
+
+<nav class="bar" aria-label="Deck controls">
+  <button class="nav" id="bPrev" aria-label="Previous">&#8592;</button>
+  <div class="jw"><button class="cnt" id="cnt" aria-haspopup="true" aria-expanded="false" title="Jump to a slide">01 / 11</button><div class="jmenu" id="jmenu" role="menu" hidden></div></div>
+  <button class="nav" id="bNext" aria-label="Next">&#8594;</button>
+  <div class="prog nav"><i id="prog"></i></div>
+  <button class="nav" id="bFull" title="Full screen">Full screen</button>
+</nav>
+</div>
+
+<aside id="notes" aria-label="Presenter notes">
+  <button class="x" id="bClose">Close</button>
+  <h2 id="nT"></h2>
+  <h4>Talk track</h4><p id="nTalk"></p>
+  <p class="keys">Right arrow or Space builds the next step. Left arrow steps back. N opens presenter notes.</p>
+</aside>
+
+<script>
+{
+const NOTES=[
+ {t:"Most companies stop at the annual checkup. Supershyft turns those routine diagnostics into personal health risks, clear actions and health KPIs the organization can actually measure.",c:["Exact biomarker count for the package being marketed. The source deck states 88+; package composition may vary."]},
+ {t:"BIO-AI is the intelligence layer connecting every part of the experience: biomarker insights, risk prediction, consultations, the app and the HR dashboard. And the assessment can be done wherever the employee is.",c:["Every displayed module is part of the current commercial offering. Mark optional services as \"available based on programme\".","\"Prevent and predict\" is a performance-style claim: run it through claims review."]},
+ {t:"We are a preventive-health company. We saw people read only the bold markers on a lab report, and miss the early signs underneath. So we built BIO-AI to make every report easy to understand.",c:[]},
+ {t:"BIO-AI is our own model, developed fully in-house over years of research with IIT Bombay, with no dependency on generic LLMs. It learns continuously under medical expert oversight and uses India-specific reference ranges.",c:[]},
+ {t:"At the employee level, we bring the journey together from testing to interpretation and action. The shift we offer: from compliance-driven checkups to action-driven healthcare. The exact service mix is configured per programme.",c:["Show only interventions available in the proposed package. Label consultations as programme-dependent where applicable."]},
+ {t:"BIO-AI is grounded in published validation work: a systems-biology approach, tested on 75,000+ profiles, that spots risk before diagnosis. Built in India, by Indians, for the world.",c:["The paper's first page carries a MetFlux Research confidentiality notice and Fitnastic and MetFlux branding. Confirm you are cleared to show it externally.","\"Trusted by doctors\": keep a named reference or endorsement ready."]},
+ {t:"Different organizations have engaged Supershyft for personalized health initiatives. This breadth shows our ability to work with different workforce types and operating environments.",c:["Confirm every logo is cleared for external use, and that the relationship type (customer, camp, pilot, event) is described accurately when asked."]},
+ {t:"A value can look normal for years while the risk underneath doubles. We track the trajectory, so we act while the report still says normal, not after it says diabetic.",c:[]},
+ {t:"For employees, personal relevance and clear next steps. For HR, a structured view of participation and workforce-health trends. For the organization, a measurable programme and proof of risk reduction.",c:["Add the real X% and Y figures, with cohort, period and how risk reduction was measured."]},
+ {t:"Health information is sensitive. These are the standards we follow across information security, privacy, laboratory quality and data protection.",c:["Confirm the status wording for each standard before external use. ISO 27799 is guidance and is not usually certified on its own; NABL accreditation belongs to the partner laboratory."]},
+ {t:"Close on the shift: stop measuring tests conducted, start measuring health risks prevented. Then the ask: a BIO-AI Health Assessment for the team.",c:[]}
+];
+const $=s=>document.querySelector(s);
+const root=document.documentElement,stage=$('#stage'),vp=$('#vp');
+const slides=[...document.querySelectorAll('.slide')];
+const N=slides.length;
+const rmq=matchMedia('(prefers-reduced-motion: reduce)');
+let cur=0,step=0,reader=false,rm=rmq.matches;
+const pad=n=>String(n).padStart(2,'0');
+const f=n=>n.toFixed(0);
+
+/* slide 01: particles from lab to engine to phone */
+{const P=[["M208 304C226 284 238 324 257 304",1.8,0],["M208 304C226 284 238 324 257 304",1.8,.9],["M408 300C430 280 446 320 470 300",1.8,.4,1],["M408 300C430 280 446 320 470 300",1.8,1.3,1]];
+$('#hpz').innerHTML=P.map(p=>`<i class="hpz${p[3]?' t':''}" style="--p:path('${p[0]}');--t:${p[1]}s;--d:${(3.2+p[2]).toFixed(1)}s"></i>`).join('');}
+
+/* slide 02: living intelligence tree */
+const MODS=[["88+ Biomarker Insights","drop"],["Health Risk Insights","pulse"],["Predicting Metabolic Conditions","chart"],["Personalized Nutrition Consultations","leaf"],["Fitness and Lifestyle Guidance","fit"],["1:1 Doctor Consultations","steth"],["BIO-AI App","phone"],["HR Dashboard","dash"]];
+const cx=800,cy=372,rx=372,ry=232,R0=116;
+const bz=(p,t)=>{const u=1-t;return[u*u*u*p[0]+3*u*u*t*p[2]+3*u*t*t*p[4]+t*t*t*p[6],u*u*u*p[1]+3*u*u*t*p[3]+3*u*t*t*p[5]+t*t*t*p[7]]};
+const bzd=(p,t)=>{const u=1-t;return[3*u*u*(p[2]-p[0])+6*u*t*(p[4]-p[2])+3*t*t*(p[6]-p[4]),3*u*u*(p[3]-p[1])+6*u*t*(p[5]-p[3])+3*t*t*(p[7]-p[5])]};
+let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+let gh='',th='',nh='',mh='',ph='',ah='';
+MODS.forEach((m,i)=>{
+  const a=(-67.5+i*45)*Math.PI/180,c=Math.cos(a),s=Math.sin(a);
+  const sx=cx+R0*c,sy=cy+R0*s,ex=cx+rx*c,ey=cy+ry*s;
+  const dx=ex-sx,dy=ey-sy,L=Math.hypot(dx,dy),ux=dx/L,uy=dy/L,nx=-uy,ny=ux,bd=(i%2?1:-1)*Math.min(46,L*.2);
+  const P=[sx,sy,sx+ux*L*.34+nx*bd,sy+uy*L*.34+ny*bd,sx+ux*L*.7-nx*bd*.55,sy+uy*L*.7-ny*bd*.55,ex,ey];
+  const d=`M${f(P[0])} ${f(P[1])}C${f(P[2])} ${f(P[3])} ${f(P[4])} ${f(P[5])} ${f(P[6])} ${f(P[7])}`;
+  const t0=(.25+i*.12);
+  gh+=`<linearGradient id="gb${i}" gradientUnits="userSpaceOnUse" x1="${f(sx)}" y1="${f(sy)}" x2="${f(ex)}" y2="${f(ey)}"><stop offset="0" stop-color="#a48bff"/><stop offset=".5" stop-color="#4f8dff"/><stop offset="1" stop-color="#34d6c2"/></linearGradient>`;
+  th+=`<path d="${d}" pathLength="1" stroke="url(#gb${i})" stroke-width="9" stroke-opacity=".12" data-step="1" style="--d:${t0.toFixed(2)}s"/>`;
+  th+=`<path d="${d}" pathLength="1" stroke="url(#gb${i})" stroke-width="2.2" data-step="1" style="--d:${t0.toFixed(2)}s"/>`;
+  [[.36,1],[.6,-1],[.8,1]].forEach(([t,sg],k)=>{
+    if(k===2&&i%2)return;
+    const q=bz(P,t),tg=bzd(P,t),tl=Math.hypot(tg[0],tg[1]),tx=tg[0]/tl,ty=tg[1]/tl;
+    const ang=(32+rnd()*14)*Math.PI/180*sg,cs=Math.cos(ang),sn=Math.sin(ang);
+    const vx=tx*cs-ty*sn,vy=tx*sn+ty*cs,len=48+rnd()*42;
+    const qx=q[0]+vx*len,qy=q[1]+vy*len,mx=q[0]+vx*len*.45+(-vy)*sg*10,my=q[1]+vy*len*.45+vx*sg*10;
+    const dd=(t0+.7+t*.9).toFixed(2);
+    th+=`<path d="M${f(q[0])} ${f(q[1])}Q${f(mx)} ${f(my)} ${f(qx)} ${f(qy)}" pathLength="1" stroke="url(#gb${i})" stroke-width="1.2" stroke-opacity=".75" data-step="1" style="--d:${dd}s"/>`;
+    nh+=`<circle cx="${f(qx)}" cy="${f(qy)}" r="2.4" fill="#cfe8ff" data-step="1" style="--d:${(+dd+1).toFixed(2)}s"/>`;
+    if(k===0){const q2=[q[0]+vx*len*.6,q[1]+vy*len*.6],a2=ang*-1.2,c2=Math.cos(a2),s2=Math.sin(a2),wx=vx*c2-vy*s2,wy=vx*s2+vy*c2;
+      th+=`<path d="M${f(q2[0])} ${f(q2[1])}L${f(q2[0]+wx*26)} ${f(q2[1]+wy*26)}" pathLength="1" stroke="url(#gb${i})" stroke-width="1" stroke-opacity=".55" data-step="1" style="--d:${(+dd+.6).toFixed(2)}s"/>`;}
+  });
+  const nd=(t0+1.55).toFixed(2);
+  nh+=`<circle cx="${f(ex)}" cy="${f(ey)}" r="20" fill="url(#gNode)" data-step="1" style="--d:${nd}s"/><circle cx="${f(ex)}" cy="${f(ey)}" r="4.5" fill="#effdff" data-step="1" style="--d:${nd}s"/>`;
+  const side=c>=0?'r':'l',lx=ex+(c>=0?24:-24);
+  mh+=`<div class="lab ${side}" data-step="1" style="--x:${f(lx)}px;--y:${f(ey)}px;--d:${(+nd+.25).toFixed(2)}s"><span class="li"><svg class="i"><use href="#i-${m[1]}"/></svg></span><span>${m[0]}</span></div>`;
+  ph+=`<i class="pz" style="--p:path('${d}');--d:${(3.6+i*.5).toFixed(2)}s"></i>`;
+});
+for(let i=0;i<22;i++){const a=rnd()*Math.PI*2,r=200+rnd()*460;ah+=`<circle class="amb" cx="${f(cx+r*Math.cos(a))}" cy="${f(cy+r*.6*Math.sin(a))}" r="${(.9+rnd()*1.4).toFixed(1)}" fill="${i%3?'#9fe9dd':'#b9a6ff'}" opacity="${(.15+rnd()*.35).toFixed(2)}" style="--d:${(rnd()*4).toFixed(2)}s"/>`;}
+$('#grads').outerHTML=gh;$('#tree').innerHTML=th;$('#nodes').innerHTML=nh;$('#bmods').innerHTML=mh;$('#pulses').innerHTML=ph;$('#amb').innerHTML=ah;
+
+/* slide 05: horizontal neural tree */
+{
+const X0=150,X1=1460,TY=380,yT=x=>TY+15*Math.sin((x-X0)/118)-6*Math.sin((x-X0)/47);
+const pts=[];for(let x=X0;x<=X1;x+=40)pts.push([x,yT(x)]);
+let td=`M${f(pts[0][0])} ${f(pts[0][1])}`;
+for(let k=0;k<pts.length-1;k++){const p0=pts[k-1]||pts[k],p1=pts[k],p2=pts[k+1],p3=pts[k+2]||p2;
+  td+=`C${f(p1[0]+(p2[0]-p0[0])/6)} ${f(p1[1]+(p2[1]-p0[1])/6)} ${f(p2[0]-(p3[0]-p1[0])/6)} ${f(p2[1]-(p3[1]-p1[1])/6)} ${f(p2[0])} ${f(p2[1])}`;}
+const TD=2.6,T0=.15,at=x=>T0+TD*(x-X0)/(X1-X0);
+let th=`<path d="${td}" pathLength="1" stroke="url(#gTrunk)" stroke-width="10" stroke-opacity=".12" data-step="1" style="--d:${T0}s;--dur:${TD}s"/><path d="${td}" pathLength="1" stroke="url(#gTrunk)" stroke-width="2.6" data-step="1" style="--d:${T0}s;--dur:${TD}s"/>`;
+let nh='',gh='',ph='',ah='',vars='';
+ph+=`<i class="npz" style="--p:path('${td}');--t:6s;--d:4.8s"></i><i class="npz" style="--p:path('${td}');--t:6s;--d:7.8s"></i>`;
+const cxs=[259,529,799,1069,1339],NY=458;
+cxs.forEach((x,k)=>{
+  const sx=x-78,sy=yT(sx),d0=at(sx);
+  const P=[sx,sy,sx+34,sy+8,x-6,NY-50,x,NY];
+  const d=`M${f(sx)} ${f(sy)}C${f(P[2])} ${f(P[3])} ${f(P[4])} ${f(P[5])} ${f(x)} ${NY}`;
+  gh+=`<linearGradient id="gn${k}" gradientUnits="userSpaceOnUse" x1="${f(sx)}" y1="${f(sy)}" x2="${x}" y2="${NY}"><stop offset="0" stop-color="#6f86ff"/><stop offset="1" stop-color="#34d6c2"/></linearGradient>`;
+  th+=`<path d="${d}" pathLength="1" stroke="url(#gn${k})" stroke-width="7" stroke-opacity=".14" data-step="1" style="--d:${d0.toFixed(2)}s;--dur:1.1s"/><path d="${d}" pathLength="1" stroke="url(#gn${k})" stroke-width="2" data-step="1" style="--d:${d0.toFixed(2)}s;--dur:1.1s"/>`;
+  nh+=`<circle cx="${x}" cy="${NY}" r="16" fill="url(#gNode)" data-step="1" style="--d:${(d0+1).toFixed(2)}s"/><circle cx="${x}" cy="${NY}" r="4" fill="#effdff" data-step="1" style="--d:${(d0+1).toFixed(2)}s"/>`;
+  vars+=`--di${k}:${(d0+1.15).toFixed(2)}s;--dt${k}:${(d0+1.45).toFixed(2)}s;`;
+  ph+=`<i class="npz" style="--p:path('${d}');--t:2.6s;--d:${(5.2+k*.9).toFixed(2)}s"></i>`;
+});
+for(let k=0;k<16;k++){ah+=`<circle class="amb" cx="${f(160+rnd()*1300)}" cy="${f(300+rnd()*180)}" r="${(.8+rnd()*1.2).toFixed(1)}" fill="${k%3?'#9fe9dd':'#b9a6ff'}" opacity="${(.12+rnd()*.3).toFixed(2)}" style="--d:${(rnd()*4).toFixed(2)}s"/>`;}
+$('#bgr').outerHTML=gh;$('#ntree').innerHTML=th;$('#nnodes').innerHTML=nh;$('#npulses').innerHTML=ph;$('#namb').innerHTML=ah;
+$('#stages').setAttribute('style',vars);
+}
+
+/* shell: logo, review chip, step counts */
+slides.forEach((s,i)=>{
+  s.max=Math.max(0,...[...s.querySelectorAll('[data-step]')].map(e=>+e.dataset.step));
+  const l=document.createElement('span');l.className='lg-m';l.setAttribute('role','img');l.setAttribute('aria-label','Supershyft');s.prepend(l);
+});
+
+function apply(s,st){
+  s.querySelectorAll('[data-step]').forEach(e=>e.classList.toggle('on',+e.dataset.step<=st));
+  for(let k=0;k<=s.max;k++)s.classList.toggle('s'+k,k<=st);
+}
+function ui(){
+  const s=slides[cur];
+  $('#cnt').textContent=`${pad(cur+1)} / ${pad(N)}`;
+  [...$('#jmenu').children].forEach((b,k)=>b.setAttribute('aria-current',k===cur));
+  const total=slides.reduce((a,x)=>a+x.max+1,0);
+  const done=slides.slice(0,cur).reduce((a,x)=>a+x.max+1,0)+step+1;
+  $('#prog').style.width=(done/total*100)+'%';
+  $('#nT').textContent=`${pad(cur+1)}  ${s.dataset.title}`;
+  $('#nTalk').textContent=NOTES[cur].t;
+}
+function go(i,st,fromHash){
+  i=Math.max(0,Math.min(N-1,i));
+  const prev=slides[cur];
+  if(rm||reader)st=slides[i].max;
+  if(i!==cur){
+    prev.classList.remove('active');
+    setTimeout(()=>{if(slides[cur]!==prev&&!reader)apply(prev,-1)},600);
+    cur=i;slides[i].classList.add('active');
+    step=st;
+    if(st===0&&!rm){apply(slides[i],-1);requestAnimationFrame(()=>requestAnimationFrame(()=>apply(slides[i],0)))}
+    else apply(slides[i],st);
+  }else{step=st;apply(slides[i],st)}
+  if(!fromHash){try{history.replaceState(null,'','#'+slides[i].id)}catch(e){}}
+  if(reader&&!fromHash)slides[i].scrollIntoView({behavior:rm?'auto':'smooth'});
+  ui();
+}
+function next(){if(!reader&&!rm&&step<slides[cur].max)go(cur,step+1);else if(cur<N-1)go(cur+1,0)}
+function prev(){if(!reader&&!rm&&step>0)go(cur,step-1);else if(cur>0)go(cur-1,slides[cur-1].max)}
+
+function fit(){
+  const r=innerWidth<860;
+  if(r!==reader){reader=r;root.classList.toggle('reader',r);if(r)slides.forEach(s=>apply(s,s.max));else{slides.forEach((s,i)=>{if(i!==cur)apply(s,-1)})}}
+  if(!reader){const W=vp.clientWidth,H=vp.clientHeight,k=Math.min(W/1600,H/900);
+    stage.style.transform=`translate(${((W-1600*k)/2).toFixed(1)}px,${((H-900*k)/2).toFixed(1)}px) scale(${k})`;}
+}
+const fitObs=new ResizeObserver(fit);fitObs.observe(document.body);
+rmq.addEventListener?.('change',e=>{rm=e.matches;root.classList.toggle('rm',rm);go(cur,slides[cur].max,true)});
+root.classList.toggle('rm',rm);
+
+function openNotes(v){const o=v??!$('#notes').classList.contains('open');$('#notes').classList.toggle('open',o);}
+
+$('#bNext').addEventListener('click',next);
+$('#bPrev').addEventListener('click',prev);
+const jm=$('#jmenu'),cb=$('#cnt');
+jm.innerHTML=slides.map((x,k)=>`<button role="menuitem" data-i="${k}"><b>${pad(k+1)}</b><span></span></button>`).join('');
+[...jm.children].forEach((b,k)=>b.lastChild.textContent=slides[k].dataset.title);
+function menu(o){jm.hidden=!o;cb.setAttribute('aria-expanded',o);if(o){const c=jm.children[cur];c&&c.focus();c&&c.scrollIntoView({block:'nearest'})}}
+cb.addEventListener('click',e=>{e.stopPropagation();menu(jm.hidden)});
+jm.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;e.stopPropagation();menu(false);go(+b.dataset.i,0)});
+document.addEventListener('click',e=>{if(!jm.hidden&&!e.target.closest('.jw'))menu(false)});
+$('#bClose').addEventListener('click',()=>openNotes(false));
+$('#bFull').addEventListener('click',()=>{try{const p=document.fullscreenElement?document.exitFullscreen():root.requestFullscreen();p&&p.catch&&p.catch(()=>{})}catch(e){}});
+
+addEventListener('keydown',e=>{
+  const k=e.key;
+  if(!jm.hidden){if(k==='Escape'){menu(false);cb.focus()}else if(k==='ArrowDown'||k==='ArrowUp'){e.preventDefault();const it=[...jm.children],ix=it.indexOf(document.activeElement);it[(ix+(k==='ArrowDown'?1:-1)+it.length)%it.length].focus()}return}
+  if(k==='ArrowRight'||k==='PageDown'||k===' '){e.preventDefault();next()}
+  else if(k==='ArrowLeft'||k==='PageUp'){e.preventDefault();prev()}
+  else if(k==='Home'){go(0,0)}
+  else if(k==='End'){go(N-1,slides[N-1].max)}
+  else if(k==='n'||k==='N'){openNotes()}
+  else if(k==='Escape'){openNotes(false)}
+});
+let px=null,py=0;
+vp.addEventListener('pointerdown',e=>{px=e.clientX;py=e.clientY});
+vp.addEventListener('pointerup',e=>{
+  if(px===null||reader||!jm.hidden)return;const dx=e.clientX-px,dy=e.clientY-py;px=null;
+  if(e.target.closest('a,button'))return;
+  if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){dx<0?next():prev()}
+  else if(Math.abs(dx)<8&&Math.abs(dy)<8){e.clientX<innerWidth*.25?prev():next()}
+});
+const idx=()=>{const h=location.hash.slice(1);const i=slides.findIndex(s=>s.id===h);return i<0?0:i};
+addEventListener('hashchange',()=>{const i=idx();if(i!==cur)go(i,0,true)});
+const vis=new IntersectionObserver(es=>{if(!reader)return;es.forEach(en=>{if(en.isIntersecting){cur=slides.indexOf(en.target);step=slides[cur].max;ui()}})},{rootMargin:'-45% 0px -45% 0px'});
+slides.forEach(s=>vis.observe(s));
+
+fit();
+const start=idx();
+slides.forEach(s=>apply(s,reader?s.max:-1));
+cur=start;slides[start].classList.add('active');
+if(rm||reader){step=slides[start].max;apply(slides[start],step)}
+else{step=0;requestAnimationFrame(()=>requestAnimationFrame(()=>apply(slides[start],0)))}
+if(reader&&start)slides[start].scrollIntoView();
+ui();
+}
+</script>
+</body>
+</html>

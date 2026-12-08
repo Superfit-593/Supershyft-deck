@@ -18,9 +18,9 @@ Then visit http://localhost:8000.
 - Left arrow: step back
 - Click the page number in the bottom bar to jump to any slide
 - Full screen button for presenting
-- Below 860px wide, the deck switches to a scrolling reader view
+- On phones the 16:9 deck scales to fit; turn the phone sideways for a larger view
 
 ## Structure
 
 - `index.html`: the complete deck (markup, styles and scripts)
-- `assets/`: app screenshot, research paper page, client logos, standards marks and the Supershyft logo
+- `assets/`: app and HR dashboard screens, After Party and goodie bag photos, research paper page, client logos, standards marks and the Supershyft logo
